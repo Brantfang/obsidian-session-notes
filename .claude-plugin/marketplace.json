@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-session-notes",
+  "owner": {
+    "name": "Brantfang",
+    "url": "https://github.com/Brantfang"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-session-notes",
+      "source": "./",
+      "description": "根据当前会话生成并持续完善 Obsidian 笔记",
+      "version": "0.1.0"
+    }
+  ]
+}

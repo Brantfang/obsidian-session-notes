@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-session-notes",
+  "version": "0.1.0",
+  "description": "将 AI Agent 当前可见的会话上下文整理并持续维护为 Obsidian 笔记。",
+  "author": {
+    "name": "Brantfang",
+    "url": "https://github.com/Brantfang"
+  },
+  "repository": "https://github.com/Brantfang/obsidian-session-notes",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "notes",
+    "session",
+    "knowledge-management",
+    "agent-skills"
+  ]
+}
